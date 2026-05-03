@@ -6,7 +6,7 @@ export default function ProductCard({ product }) {
 			<img
 				className='product-card-image'
 				src={product.image}
-				alt='product image'
+				alt={product.name}
 			/>
 			<div className='product-card-content'>
 				<h3 className='product-card-name'>{product.name}</h3>
